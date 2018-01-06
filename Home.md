@@ -1,3 +1,5 @@
+# Privacy Policy
+
 ### What personal information do we collect from the people that visit our blog, website or app?
 When registering on our app, as appropriate, you may be asked to enter your name, email address or other details to help you with your experience.
 
